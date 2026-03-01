@@ -1,0 +1,1 @@
+package com.multithreading.manager; public class ThreadFactoryImpl implements java.util.concurrent.ThreadFactory { public Thread newThread(Runnable r){ return new Thread(r); }}
